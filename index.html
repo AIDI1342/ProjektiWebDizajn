@@ -1,13 +1,106 @@
 <!doctype html>
-<html lang="en">
+<html lang="sq">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width= , initial-scale=1.0" />
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ADMarket - Kryefaqja</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <p>allo drin kolega</p>
-    <h1>DRIN</h1>
+    <header>
+      <div class="kreu">
+        <a class="logo" href="index.html">ADMarket</a>
+        <button id="hapMenu" type="button">Menu</button>
+        <nav id="menu">
+          <ul>
+            <li><a class="aktive" href="index.html">Kryefaqja</a></li>
+            <li><a href="produktet.html">Produktet</a></li>
+            <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+            <li><a href="login.html">Hyr</a></li>
+            <li><a href="register.html">Regjistrohu</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="faqja">
+      <main>
+        <section class="slider">
+          <article class="slajd">
+            <p>Fruta</p>
+            <h1>Fruta të freskëta çdo mëngjes</h1>
+            <p>
+              Molla, banane, portokaj dhe fruta të stinës, të sjella në market
+              çdo ditë.
+            </p>
+          </article>
+          <article class="slajd">
+            <p>Perime</p>
+            <h1>Perime për kuzhinën tënde</h1>
+            <p>
+              Domate, speca, sallatë dhe perime të tjera për ushqim të
+              përditshëm.
+            </p>
+          </article>
+          <article class="slajd">
+            <p>Ushqime ditore</p>
+            <h1>Buka, qumështi dhe vezët</h1>
+            <p>Gjërat që blihen shpesh: bukë, qumësht, vezë dhe djathë.</p>
+          </article>
+          <div class="kontroll">
+            <button id="para" type="button">Para</button>
+            <button id="tjeter" type="button">Tjetra</button>
+          </div>
+        </section>
+
+        <section>
+          <h2>Në market sot</h2>
+          <div class="rrjeta">
+            <article class="karta">
+              <div class="ikona fruta">🍎</div>
+              <h3>Molla</h3>
+              <p>1 kg, të ëmbla dhe të forta.</p>
+              <p class="cmimi"><strong>0.90 €</strong></p>
+            </article>
+            <article class="karta">
+              <div class="ikona perime">🍅</div>
+              <h3>Domate</h3>
+              <p>1 kg, të përshtatshme për sallatë.</p>
+              <p class="cmimi"><strong>1.20 €</strong></p>
+            </article>
+            <article class="karta">
+              <div class="ikona ditore">🥛</div>
+              <h3>Qumësht</h3>
+              <p>1 litër, i freskët.</p>
+              <p class="cmimi"><strong>1.10 €</strong></p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <h2>Orari</h2>
+        <ul class="orari">
+          <li><span>E hënë - e premte</span><span>08:00 - 20:00</span></li>
+          <li><span>E shtunë</span><span>08:00 - 18:00</span></li>
+          <li><span>E diel</span><span>09:00 - 14:00</span></li>
+        </ul>
+        <h2>Ku gjendemi</h2>
+        <p>
+          Rruga e Dardanisë, Prishtinë. Porositë merren në dyqan ose me dërgesë
+          në qytet.
+        </p>
+        <p><a href="produktet.html">Shiko të gjitha produktet</a></p>
+      </aside>
+    </div>
+
+    <footer>
+      <p>
+        ADMarket &copy; 2026. Market ushqimesh: fruta, perime dhe ushqime
+        ditore.
+      </p>
+    </footer>
+
+    <script src="js/script.js"></script>
   </body>
-  <h3>Drini nisja kodo mo</h3>
 </html>
