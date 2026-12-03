@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ADMarket - Hyr</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="kreu">
+        <a class="logo" href="index.html">ADMarket</a>
+        <button id="hapMenu" type="button">Menu</button>
+        <nav id="menu">
+          <ul>
+            <li><a href="index.html">Kryefaqja</a></li>
+            <li><a href="produktet.html">Produktet</a></li>
+            <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+            <li><a class="aktive" href="login.html">Hyr</a></li>
+            <li><a href="register.html">Regjistrohu</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="faqja">
+      <main>
+        <section>
+          <h1>Hyr në llogari</h1>
+          <form id="formaHyrjes" class="formulari">
+            <div class="fushe">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="fushe">
+              <label for="fjalekalimi">Fjalëkalimi</label>
+              <div class="fjalekalimi">
+                <input
+                  id="fjalekalimi"
+                  name="fjalekalimi"
+                  type="password"
+                  required
+                />
+                <button id="shfaq1" type="button">Shfaq</button>
+              </div>
+            </div>
+            <div class="fushe">
+              <label class="kusht">
+                <input type="checkbox" name="mbajMend" />
+                Më mbaj mend në këtë pajisje
+              </label>
+            </div>
+            <button type="submit">Hyr</button>
+            <p id="mesazhi"></p>
+            <p>Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
+          </form>
+        </section>
+      </main>
+
+      <aside>
+        <h2>Pse të hysh</h2>
+        <p>Me llogari sheh porositë e mëparshme dhe adresën e dërgesës.</p>
+        <p>
+          Nëse ke harruar fjalëkalimin, regjistrohu përsëri me të njëjtin email.
+        </p>
+      </aside>
+    </div>
+
+    <footer>
+      <p>
+        ADMarket &copy; 2026. Market ushqimesh: fruta, perime dhe ushqime
+        ditore.
+      </p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
