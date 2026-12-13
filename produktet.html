@@ -1,111 +1,122 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sq">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ADMarket - Produktet</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header>
-    <div class="kreu">
-      <a class="logo" href="index.html">ADMarket</a>
-      <button id="hapMenu" type="button">Menu</button>
-      <nav id="menu">
-        <ul>
-          <li><a href="index.html">Kryefaqja</a></li>
-          <li><a class="aktive" href="produktet.html">Produktet</a></li>
-          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
-          <li><a href="login.html">Hyr</a></li>
-          <li><a href="register.html">Regjistrohu</a></li>
-        </ul>
-      </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ADMarket - Produktet</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="kreu">
+        <a class="logo" href="index.html">ADMarket</a>
+        <button id="hapMenu" type="button">Menu</button>
+        <nav id="menu">
+          <ul>
+            <li><a href="index.html">Kryefaqja</a></li>
+            <li><a class="aktive" href="produktet.html">Produktet</a></li>
+            <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+            <li><a href="login.html">Hyr</a></li>
+            <li><a href="register.html">Regjistrohu</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="faqja">
+      <main>
+        <section>
+          <h1>Produktet</h1>
+          <p>Zgjidh një kategori ose shikoji të gjitha.</p>
+          <div class="filtra">
+            <button class="filter aktive" type="button" data-lloji="tegjitha">
+              Të gjitha
+            </button>
+            <button class="filter" type="button" data-lloji="fruta">
+              Fruta
+            </button>
+            <button class="filter" type="button" data-lloji="perime">
+              Perime
+            </button>
+            <button class="filter" type="button" data-lloji="ditore">
+              Ushqime ditore
+            </button>
+          </div>
+          <div class="rrjeta">
+            <article class="karta produkt fruta">
+              <div class="ikona fruta">🍎</div>
+              <h3>Molla</h3>
+              <p>Fruta të freskëta, 1 kg.</p>
+              <p class="cmimi"><strong>0.90 €</strong></p>
+            </article>
+            <article class="karta produkt fruta">
+              <div class="ikona fruta">🍌</div>
+              <h3>Banane</h3>
+              <p>Të pjekura, 1 kg.</p>
+              <p class="cmimi"><strong>1.30 €</strong></p>
+            </article>
+            <article class="karta produkt fruta">
+              <div class="ikona fruta">🍊</div>
+              <h3>Portokaj</h3>
+              <p>Me lëng, 1 kg.</p>
+              <p class="cmimi"><strong>1.40 €</strong></p>
+            </article>
+            <article class="karta produkt perime">
+              <div class="ikona perime">🍅</div>
+              <h3>Domate</h3>
+              <p>Për sallatë ose gjellë, 1 kg.</p>
+              <p class="cmimi"><strong>1.20 €</strong></p>
+            </article>
+            <article class="karta produkt perime">
+              <div class="ikona perime">🥒</div>
+              <h3>Kastravec</h3>
+              <p>Të freskët, 1 kg.</p>
+              <p class="cmimi"><strong>0.80 €</strong></p>
+            </article>
+            <article class="karta produkt perime">
+              <div class="ikona perime">🫑</div>
+              <h3>Speca</h3>
+              <p>Të kuq dhe të gjelbër, 1 kg.</p>
+              <p class="cmimi"><strong>1.60 €</strong></p>
+            </article>
+            <article class="karta produkt ditore">
+              <div class="ikona ditore">🍞</div>
+              <h3>Bukë</h3>
+              <p>Bukë e bardhë, 500 g.</p>
+              <p class="cmimi"><strong>0.50 €</strong></p>
+            </article>
+            <article class="karta produkt ditore">
+              <div class="ikona ditore">🥛</div>
+              <h3>Qumësht</h3>
+              <p>Qumësht i freskët, 1 L.</p>
+              <p class="cmimi"><strong>1.10 €</strong></p>
+            </article>
+            <article class="karta produkt ditore">
+              <div class="ikona ditore">🥚</div>
+              <h3>Vezë</h3>
+              <p>Kuti me 10 vezë.</p>
+              <p class="cmimi"><strong>2.20 €</strong></p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <aside>
+        <h2>Kategoritë</h2>
+        <p><strong>Fruta</strong> për mëngjes dhe me vete.</p>
+        <p><strong>Perime</strong> për gjellë dhe sallata.</p>
+        <p><strong>Ushqime ditore</strong> që duhen pothuajse çdo ditë.</p>
+        <p>Çmimet janë për njësi, siç shkruhet te secili produkt.</p>
+      </aside>
     </div>
-  </header>
 
-  <div class="faqja">
-    <main>
-      <section>
-        <h1>Produktet</h1>
-        <p>Zgjidh një kategori ose shikoji të gjitha.</p>
-        <div class="filtra">
-          <button class="filter aktive" type="button" data-lloji="tegjitha">Të gjitha</button>
-          <button class="filter" type="button" data-lloji="fruta">Fruta</button>
-          <button class="filter" type="button" data-lloji="perime">Perime</button>
-          <button class="filter" type="button" data-lloji="ditore">Ushqime ditore</button>
-        </div>
-        <div class="rrjeta">
-          <article class="karta produkt fruta">
-            <div class="ikona fruta">🍎</div>
-            <h3>Molla</h3>
-            <p>Fruta të freskëta, 1 kg.</p>
-            <p class="cmimi"><strong>0.90 €</strong></p>
-          </article>
-          <article class="karta produkt fruta">
-            <div class="ikona fruta">🍌</div>
-            <h3>Banane</h3>
-            <p>Të pjekura, 1 kg.</p>
-            <p class="cmimi"><strong>1.30 €</strong></p>
-          </article>
-          <article class="karta produkt fruta">
-            <div class="ikona fruta">🍊</div>
-            <h3>Portokaj</h3>
-            <p>Me lëng, 1 kg.</p>
-            <p class="cmimi"><strong>1.40 €</strong></p>
-          </article>
-          <article class="karta produkt perime">
-            <div class="ikona perime">🍅</div>
-            <h3>Domate</h3>
-            <p>Për sallatë ose gjellë, 1 kg.</p>
-            <p class="cmimi"><strong>1.20 €</strong></p>
-          </article>
-          <article class="karta produkt perime">
-            <div class="ikona perime">🥒</div>
-            <h3>Kastravec</h3>
-            <p>Të freskët, 1 kg.</p>
-            <p class="cmimi"><strong>0.80 €</strong></p>
-          </article>
-          <article class="karta produkt perime">
-            <div class="ikona perime">🫑</div>
-            <h3>Speca</h3>
-            <p>Të kuq dhe të gjelbër, 1 kg.</p>
-            <p class="cmimi"><strong>1.60 €</strong></p>
-          </article>
-          <article class="karta produkt ditore">
-            <div class="ikona ditore">🍞</div>
-            <h3>Bukë</h3>
-            <p>Bukë e bardhë, 500 g.</p>
-            <p class="cmimi"><strong>0.50 €</strong></p>
-          </article>
-          <article class="karta produkt ditore">
-            <div class="ikona ditore">🥛</div>
-            <h3>Qumësht</h3>
-            <p>Qumësht i freskët, 1 L.</p>
-            <p class="cmimi"><strong>1.10 €</strong></p>
-          </article>
-          <article class="karta produkt ditore">
-            <div class="ikona ditore">🥚</div>
-            <h3>Vezë</h3>
-            <p>Kuti me 10 vezë.</p>
-            <p class="cmimi"><strong>2.20 €</strong></p>
-          </article>
-        </div>
-      </section>
-    </main>
+    <footer>
+      <p>
+        ADMarket &copy; 2026. Market ushqimesh: fruta, perime dhe ushqime
+        ditore.
+      </p>
+    </footer>
 
-    <aside>
-      <h2>Kategoritë</h2>
-      <p><strong>Fruta</strong> për mëngjes dhe me vete.</p>
-      <p><strong>Perime</strong> për gjellë dhe sallata.</p>
-      <p><strong>Ushqime ditore</strong> që duhen pothuajse çdo ditë.</p>
-      <p>Çmimet janë për njësi, siç shkruhet te secili produkt.</p>
-    </aside>
-  </div>
-
-  <footer>
-    <p>ADMarket &copy; 2026. Market ushqimesh: fruta, perime dhe ushqime ditore.</p>
-  </footer>
-
-  <script src="js/script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
