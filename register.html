@@ -1,108 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sq">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ADMarket - Regjistrohu</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <header>
-    <div class="kreu">
-      <a class="logo" href="index.html">ADMarket</a>
-      <button id="hapMenu" type="button">Menu</button>
-      <nav id="menu">
-        <ul>
-          <li><a href="index.html">Kryefaqja</a></li>
-          <li><a href="produktet.html">Produktet</a></li>
-          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
-          <li><a href="login.html">Hyr</a></li>
-          <li><a class="aktive" href="register.html">Regjistrohu</a></li>
-        </ul>
-      </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ADMarket - Regjistrohu</title>
+    <
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="kreu">
+        <a class="logo" href="index.html">ADMarket</a>
+        <button id="hapMenu" type="button">Menu</button>
+        <nav id="menu">
+          <ul>
+            <li><a href="index.html">Kryefaqja</a></li>
+            <li><a href="produktet.html">Produktet</a></li>
+            <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+            <li><a href="login.html">Hyr</a></li>
+            <li><a class="aktive" href="register.html">Regjistrohu</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="faqja">
+      <main>
+        <section>
+          <h1>Krijo llogari</h1>
+          <form id="formaRegjistrimit" class="formulari">
+            <div class="dy">
+              <div class="fushe">
+                <label for="emri">Emri</label>
+                <input id="emri" name="emri" type="text" required />
+              </div>
+              <div class="fushe">
+                <label for="mbiemri">Mbiemri</label>
+                <input id="mbiemri" name="mbiemri" type="text" required />
+              </div>
+            </div>
+            <div class="fushe">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="fushe">
+              <label for="telefoni">Telefoni</label>
+              <input id="telefoni" name="telefoni" type="tel" required />
+            </div>
+            <div class="fushe">
+              <label for="qyteti">Qyteti</label>
+              <select id="qyteti" name="qyteti" required>
+                <option value="">Zgjidh qytetin</option>
+                <option>Prishtinë</option>
+                <option>Prizren</option>
+                <option>Pejë</option>
+                <option>Gjakovë</option>
+                <option>Gjilan</option>
+                <option>Ferizaj</option>
+              </select>
+            </div>
+            <div class="fushe">
+              <label>Si do t'i marrësh produktet?</label>
+              <div class="zgjedhje">
+                <label
+                  ><input type="radio" name="marrja" value="dyqan" required />
+                  Në dyqan</label
+                >
+                <label
+                  ><input type="radio" name="marrja" value="dergese" /> Me
+                  dërgesë</label
+                >
+              </div>
+            </div>
+            <div class="fushe">
+              <label for="fjalekalimi">Fjalëkalimi</label>
+              <div class="fjalekalimi">
+                <input
+                  id="fjalekalimi"
+                  name="fjalekalimi"
+                  type="password"
+                  required
+                />
+                <button id="shfaq1" type="button">Shfaq</button>
+              </div>
+            </div>
+            <div class="fushe">
+              <label for="perserit">Përsërit fjalëkalimin</label>
+              <div class="fjalekalimi">
+                <input id="perserit" name="perserit" type="password" required />
+                <button id="shfaq2" type="button">Shfaq</button>
+              </div>
+            </div>
+            <div class="fushe">
+              <label class="kusht">
+                <input id="kushtet" type="checkbox" required />
+                I pranoj kushtet e marketit
+              </label>
+            </div>
+            <button type="submit">Regjistrohu</button>
+            <p id="mesazhi"></p>
+            <p>Ke llogari? <a href="login.html">Hyr</a></p>
+          </form>
+        </section>
+      </main>
+
+      <aside>
+        <h2>Çfarë duhet</h2>
+        <p>Emri, email-i dhe një numër telefoni mjaftojnë për të filluar.</p>
+        <p>
+          Qytetin e përdorim vetëm për dërgesë. Nëse i merr në dyqan, prapë
+          zgjidhe qytetin ku jeton.
+        </p>
+      </aside>
     </div>
-  </header>
 
-  <div class="faqja">
-    <main>
-      <section>
-        <h1>Krijo llogari</h1>
-        <form id="formaRegjistrimit" class="formulari">
-          <div class="dy">
-            <div class="fushe">
-              <label for="emri">Emri</label>
-              <input id="emri" name="emri" type="text" required>
-            </div>
-            <div class="fushe">
-              <label for="mbiemri">Mbiemri</label>
-              <input id="mbiemri" name="mbiemri" type="text" required>
-            </div>
-          </div>
-          <div class="fushe">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" required>
-          </div>
-          <div class="fushe">
-            <label for="telefoni">Telefoni</label>
-            <input id="telefoni" name="telefoni" type="tel" required>
-          </div>
-          <div class="fushe">
-            <label for="qyteti">Qyteti</label>
-            <select id="qyteti" name="qyteti" required>
-              <option value="">Zgjidh qytetin</option>
-              <option>Prishtinë</option>
-              <option>Prizren</option>
-              <option>Pejë</option>
-              <option>Gjakovë</option>
-              <option>Gjilan</option>
-              <option>Ferizaj</option>
-            </select>
-          </div>
-          <div class="fushe">
-            <label>Si do t'i marrësh produktet?</label>
-            <div class="zgjedhje">
-              <label><input type="radio" name="marrja" value="dyqan" required> Në dyqan</label>
-              <label><input type="radio" name="marrja" value="dergese"> Me dërgesë</label>
-            </div>
-          </div>
-          <div class="fushe">
-            <label for="fjalekalimi">Fjalëkalimi</label>
-            <div class="fjalekalimi">
-              <input id="fjalekalimi" name="fjalekalimi" type="password" required>
-              <button id="shfaq1" type="button">Shfaq</button>
-            </div>
-          </div>
-          <div class="fushe">
-            <label for="perserit">Përsërit fjalëkalimin</label>
-            <div class="fjalekalimi">
-              <input id="perserit" name="perserit" type="password" required>
-              <button id="shfaq2" type="button">Shfaq</button>
-            </div>
-          </div>
-          <div class="fushe">
-            <label class="kusht">
-              <input id="kushtet" type="checkbox" required>
-              I pranoj kushtet e marketit
-            </label>
-          </div>
-          <button type="submit">Regjistrohu</button>
-          <p id="mesazhi"></p>
-          <p>Ke llogari? <a href="login.html">Hyr</a></p>
-        </form>
-      </section>
-    </main>
+    <footer>
+      <p>
+        ADMarket &copy; 2026. Market ushqimesh: fruta, perime dhe ushqime
+        ditore.
+      </p>
+    </footer>
 
-    <aside>
-      <h2>Çfarë duhet</h2>
-      <p>Emri, email-i dhe një numër telefoni mjaftojnë për të filluar.</p>
-      <p>Qytetin e përdorim vetëm për dërgesë. Nëse i merr në dyqan, prapë zgjidhe qytetin ku jeton.</p>
-    </aside>
-  </div>
-
-  <footer>
-    <p>ADMarket &copy; 2026. Market ushqimesh: fruta, perime dhe ushqime ditore.</p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
