@@ -1,0 +1,329 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f6f1;
+  color: #243027;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+header {
+  background: #1f6b3a;
+  color: white;
+}
+
+.kreu {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#hapMenu {
+  display: none;
+  background: white;
+  color: #1f6b3a;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+nav a:hover,
+nav a.aktive {
+  background: #174f2b;
+}
+
+.faqja {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 22px 16px 40px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+main {
+  flex: 1;
+}
+
+aside {
+  width: 260px;
+  background: white;
+  border: 1px solid #d9e2d6;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+aside h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+.orari {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.orari li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #e4ece3;
+  padding: 6px 0;
+}
+
+.slider {
+  background: #14532d;
+  color: white;
+  border-radius: 12px;
+  padding: 28px 22px 18px;
+  margin-bottom: 22px;
+  min-height: 230px;
+}
+
+.slajd h1 {
+  margin-top: 0;
+  font-size: 34px;
+}
+
+.kontroll {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.kontroll button,
+.filtra button,
+.shto,
+button[type="submit"],
+.fjalekalimi button {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  background: #ef6c00;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.filtra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.filtra button.aktive,
+.kontroll button.aktive {
+  background: #1f6b3a;
+}
+
+.rrjeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.karta {
+  background: white;
+  border: 1px solid #d9e2d6;
+  border-radius: 10px;
+  padding: 14px;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ikona {
+  height: 74px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.fruta { background: #ffe8d6; }
+.perime { background: #e3f6e6; }
+.ditore { background: #fff4cc; }
+
+.karta h3 {
+  margin: 0 0 6px;
+}
+
+.cmimi {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.cmimi strong {
+  color: #1f6b3a;
+  font-size: 18px;
+}
+
+.vlerat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.vlerat article {
+  background: white;
+  border: 1px solid #d9e2d6;
+  border-radius: 10px;
+  padding: 14px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.formulari {
+  background: white;
+  border: 1px solid #d9e2d6;
+  border-radius: 10px;
+  padding: 18px;
+  max-width: 560px;
+}
+
+.fushe {
+  margin-bottom: 12px;
+}
+
+.fushe label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #c9d4c8;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.dy {
+  display: flex;
+  gap: 12px;
+}
+
+.dy .fushe {
+  flex: 1;
+}
+
+.fjalekalimi {
+  display: flex;
+  gap: 8px;
+}
+
+.fjalekalimi input {
+  flex: 1;
+}
+
+.fjalekalimi button {
+  background: #1f6b3a;
+}
+
+.zgjedhje {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.zgjedhje label,
+.kusht {
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.zgjedhje input,
+.kusht input {
+  width: auto;
+}
+
+#mesazhi {
+  color: #1f6b3a;
+  font-weight: bold;
+  min-height: 1.2em;
+}
+
+footer {
+  background: #174f2b;
+  color: white;
+  text-align: center;
+  padding: 16px;
+}
+
+@media (max-width: 800px) {
+  .faqja,
+  .kreu,
+  .dy {
+    flex-direction: column;
+  }
+
+  aside,
+  .karta {
+    width: 100%;
+  }
+
+  #hapMenu {
+    display: inline-block;
+    margin-left: auto;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+  }
+
+  nav.hapur {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+}
